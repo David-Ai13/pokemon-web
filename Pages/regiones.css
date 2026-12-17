@@ -1,0 +1,3 @@
+/* ===== Estilos de la pagina Regiones ===== */
+.borde-pestanas { border:1px solid #dee2e6; border-top:0; background:#fff; border-radius:0 0 .5rem .5rem; }
+.nav-tabs .nav-link.active { color:var(--rojo); font-weight:600; }
