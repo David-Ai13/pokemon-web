@@ -1,0 +1,24 @@
+/* ===== Estilos globales de todo el sitio ===== */
+:root { --rojo:#ee1515; --azul:#3b4cca; --amarillo:#ffde00; }
+
+/* Fondo y tipografia general */
+body { font-family:'Fredoka',sans-serif; background:#f4f6fb; color:#222; }
+
+/* Menu principal */
+.menu-principal { background:var(--rojo); border-bottom:4px solid #222; }
+.menu-principal .navbar-brand { font-family:'Bangers',cursive; font-size:1.6rem; letter-spacing:1px; }
+.menu-principal .nav-link.active { color:var(--amarillo); font-weight:600; }
+
+/* Textos reutilizables */
+.Textotitulo { font-family:'Bangers',cursive; color:var(--azul); font-size:3rem; letter-spacing:2px; }
+.Textosubtitulo { font-family:'Bangers',cursive; color:var(--rojo); letter-spacing:1px; }
+.Textoparrafo { font-size:1.1rem; }
+
+/* Tarjetas de Pokemon */
+.tarjeta-pokemon { border:3px solid #222; border-radius:1rem; transition:transform .2s; }
+.tarjeta-pokemon:hover { transform:translateY(-6px); }
+.etiqueta-tipo { background:var(--azul); }
+
+/* Pie de pagina */
+.pie-pagina { background:#222; color:#eee; }
+.pie-pagina a { color:var(--amarillo); text-decoration:none; }
