@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fichas de Pokémon famosos.">
+    <title>Pokédex | Pokemon Zone</title>
+
+    <!-- Fuentes de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5.3 (estructura, componentes y utilities) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css" rel="stylesheet">
+
+    <!-- Icono de la pestana -->
+    <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+
+    <!-- Hoja de estilos global y la propia de esta pagina -->
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="pokedex.css">
+</head>
+<body>
+
+    <!-- Menu para moverse entre las paginas del sitio (se vuelve hamburguesa en celular) -->
+    <nav class="navbar navbar-expand-lg navbar-dark menu-principal sticky-top" id="arriba" aria-label="Navegacion principal">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="../index.html">
+                <img src="img/logo.svg" alt="Pokebola" width="32" height="32" class="me-2">Pokemon Zone
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuCollapse" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuCollapse">
+                <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link active" href="pokedex.html">Pokédex</a></li>
+                <li class="nav-item"><a class="nav-link" href="regiones.html">Regiones</a></li>
+                <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <div class="logo-container text-center mt-4">
+            <img src="img/logo.svg" alt="Pokebola" width="90">
+        </div>
+
+        <!-- Este id permite aplicar estilos especificos a esta seccion -->
+        <div id="seccion-principal" class="container">
+            <h1 class="Textotitulo text-center">Pokédex</h1>
+            <p class="Textoparrafo text-center">
+                En esta sección encontrarás las fichas de algunos <strong>Pokémon</strong> muy conocidos. Toca una imagen para verla en grande.
+            </p>
+
+            <!-- Fichas de Pokemon en tarjetas (la imagen se amplia con el plugin Magnific Popup) -->
+            <section class="row g-4 galeria-pokemon">
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card tarjeta-pokemon h-100 text-center">
+                    <a class="popup" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" title="Pikachu">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" class="card-img-top p-3" alt="Pikachu" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <h3 class="Textosubtitulo h4">Pikachu</h3>
+                        <span class="badge etiqueta-tipo mb-2">Eléctrico</span>
+                        <p class="Textoparrafo mb-0">Ratón eléctrico que guarda energía en las bolsas de sus mejillas.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card tarjeta-pokemon h-100 text-center">
+                    <a class="popup" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png" title="Charizard">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png" class="card-img-top p-3" alt="Charizard" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <h3 class="Textosubtitulo h4">Charizard</h3>
+                        <span class="badge etiqueta-tipo mb-2">Fuego / Volador</span>
+                        <p class="Textoparrafo mb-0">Dragón de fuego que busca rivales fuertes para medir su poder.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card tarjeta-pokemon h-100 text-center">
+                    <a class="popup" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png" title="Blastoise">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png" class="card-img-top p-3" alt="Blastoise" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <h3 class="Textosubtitulo h4">Blastoise</h3>
+                        <span class="badge etiqueta-tipo mb-2">Agua</span>
+                        <p class="Textoparrafo mb-0">Lanza chorros de agua a presión desde los cañones de su caparazón.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card tarjeta-pokemon h-100 text-center">
+                    <a class="popup" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png" title="Venusaur">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png" class="card-img-top p-3" alt="Venusaur" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <h3 class="Textosubtitulo h4">Venusaur</h3>
+                        <span class="badge etiqueta-tipo mb-2">Planta / Veneno</span>
+                        <p class="Textoparrafo mb-0">La flor de su espalda absorbe el sol y llena de energía a todo su cuerpo.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card tarjeta-pokemon h-100 text-center">
+                    <a class="popup" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png" title="Gengar">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png" class="card-img-top p-3" alt="Gengar" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <h3 class="Textosubtitulo h4">Gengar</h3>
+                        <span class="badge etiqueta-tipo mb-2">Fantasma / Veneno</span>
+                        <p class="Textoparrafo mb-0">Se esconde en las sombras y se divierte asustando a la gente.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card tarjeta-pokemon h-100 text-center">
+                    <a class="popup" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png" title="Mewtwo">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png" class="card-img-top p-3" alt="Mewtwo" loading="lazy">
+                    </a>
+                    <div class="card-body">
+                        <h3 class="Textosubtitulo h4">Mewtwo</h3>
+                        <span class="badge etiqueta-tipo mb-2">Psíquico</span>
+                        <p class="Textoparrafo mb-0">Pokémon creado en un laboratorio, con un poder psíquico enorme.</p>
+                    </div>
+                </div>
+            </div>
+            </section>
+
+            <!-- Boton que abre una ventana (modal) con una explicacion -->
+            <div class="text-center my-4">
+                <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#modalTipos">¿Qué es un tipo?</button>
+            </div>
+
+            <!-- Tabla de ventajas entre tipos -->
+            <section>
+                <h2 class="Textosubtitulo">Ventajas entre tipos</h2>
+                <p class="Textoparrafo">Cada tipo es fuerte contra algunos y débil contra otros. Esta tabla resume cuatro de ellos.</p>
+                <div class="table-responsive">
+                    <table class="table table-striped tabla-tipos align-middle">
+                        <thead><tr><th>Tipo</th><th>Fuerte contra</th><th>Débil contra</th></tr></thead>
+                        <tbody>
+                        <tr><td>Fuego</td><td>Planta, Hielo, Bicho</td><td>Agua, Roca, Tierra</td></tr>
+                        <tr><td>Agua</td><td>Fuego, Tierra, Roca</td><td>Planta, Eléctrico</td></tr>
+                        <tr><td>Planta</td><td>Agua, Tierra, Roca</td><td>Fuego, Hielo, Volador</td></tr>
+                        <tr><td>Eléctrico</td><td>Agua, Volador</td><td>Tierra</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <!-- Ventana emergente de Bootstrap -->
+        <div class="modal fade" id="modalTipos" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title h5">Los tipos Pokémon</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">El tipo define qué ataques hacen más o menos daño. Un Pokémon puede tener uno o dos tipos a la vez.</div>
+                    <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Entendido</button></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de pagina compartido por todo el sitio -->
+    <footer class="pie-pagina py-4 mt-5">
+        <div class="container">
+            <div class="row text-center text-md-start align-items-center">
+                <div class="col-md-8 mb-2 mb-md-0">
+                    <p class="mb-0">&copy; 2026 David Solis Eulogio. Sitio hecho por un fan de Pokémon.</p>
+                    <small>Pokémon y sus personajes son marcas de Nintendo, Game Freak y Creatures Inc.</small>
+                </div>
+                <div class="col-md-4 text-md-end"><a href="#arriba">Volver arriba &uarr;</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts: primero Bootstrap, luego jQuery (una sola vez) y despues los plugins -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
+    <script src="../js/lightbox.js"></script>
+</body>
+</html>

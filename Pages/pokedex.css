@@ -1,0 +1,4 @@
+/* ===== Estilos de la pagina Pokedex ===== */
+#seccion-principal { padding-bottom:1rem; }
+.galeria-pokemon .card-img-top { height:230px; object-fit:contain; background:radial-gradient(circle,#fff 40%,#dfe6ff); }
+.tabla-tipos thead { background:var(--azul); color:#fff; }
